@@ -17,6 +17,11 @@
 <style>
 :root{--bg:#070B1A;--bg2:#0F172A;--purple:#7C3AED;--blue:#3B82F6;--cyan:#06B6D4;--white:#F8FAFC;--soft:#94A3B8;--glass:rgba(255,255,255,0.06);--gb:rgba(255,255,255,0.12);--radius:16px;}
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+*:focus-visible {
+  outline: 2px solid var(--purple);
+  outline-offset: 3px;
+  box-shadow: 0 0 12px rgba(124, 58, 237, 0.7) !important;
+}
 html{scroll-behavior:smooth;}
 body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--white);overflow-x:hidden;cursor:none;}
 ::-webkit-scrollbar{width:4px;}
@@ -1365,16 +1370,16 @@ footer { background:var(--bg2); border-top:1px solid var(--gb); padding:1.8rem 5
         <a href="#contact">Contact</a>
       </div>
       <div class="footer-icons-row">
-        <a href="https://www.instagram.com/hafizadullahwaseem/" target="_blank" title="Instagram" class="footer-icon-btn ig-btn">
+        <a href="https://www.instagram.com/hafizadullahwaseem/" target="_blank" title="Instagram" aria-label="Instagram" class="footer-icon-btn ig-btn">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="ig2" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#f09433"/><stop offset="50%" stop-color="#dc2743"/><stop offset="100%" stop-color="#bc1888"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="5" stroke="url(#ig2)" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="url(#ig2)" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="url(#ig2)"/></svg>
         </a>
-        <a href="mailto:hafizadullah677@gmail.com" title="Gmail" class="footer-icon-btn gm-btn">
+        <a href="mailto:hafizadullah677@gmail.com" title="Gmail" aria-label="Gmail" class="footer-icon-btn gm-btn">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="2" stroke="#EA4335" stroke-width="2"/><path d="M2 6l10 7 10-7" stroke="#EA4335" stroke-width="2"/></svg>
         </a>
-        <a href="https://www.linkedin.com/in/hafizabdullahwaseem/" target="_blank" title="LinkedIn" class="footer-icon-btn li-btn">
+        <a href="https://www.linkedin.com/in/hafizabdullahwaseem/" target="_blank" title="LinkedIn" aria-label="LinkedIn" class="footer-icon-btn li-btn">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="#0A66C2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
         </a>
-        <a href="https://github.com/hafizabdullahwaseem" target="_blank" title="GitHub" class="footer-icon-btn gh-btn">
+        <a href="https://github.com/hafizabdullahwaseem" target="_blank" title="GitHub" aria-label="GitHub" class="footer-icon-btn gh-btn">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="#fff"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
         </a>
       </div>
@@ -1388,7 +1393,7 @@ footer { background:var(--bg2); border-top:1px solid var(--gb); padding:1.8rem 5
 </footer>
 
 <!-- BACK TO TOP -->
-<button id="back-top" style="position:fixed;bottom:28px;right:28px;z-index:100;width:42px;height:42px;border-radius:50%;border:none;background:linear-gradient(135deg,var(--purple),var(--blue));color:white;cursor:pointer;display:none;align-items:center;justify-content:center;box-shadow:0 0 20px rgba(124,58,237,0.5);transition:all 0.3s;" onclick="scrollTo({top:0,behavior:'smooth'})">
+<button id="back-top" aria-label="Scroll back to top" style="position:fixed;bottom:28px;right:28px;z-index:100;width:42px;height:42px;border-radius:50%;border:none;background:linear-gradient(135deg,var(--purple),var(--blue));color:white;cursor:pointer;display:none;align-items:center;justify-content:center;box-shadow:0 0 20px rgba(124,58,237,0.5);transition:all 0.3s;" onclick="scrollTo({top:0,behavior:'smooth'})">
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
 </button>
 
@@ -2017,9 +2022,16 @@ function downloadCV(e){
   const dots = document.querySelectorAll('.nav-dot');
   
   dots.forEach(dot=>{
-    dot.addEventListener('click',()=>{
+    const triggerAction = ()=>{
       const target = document.getElementById(dot.dataset.target);
       if(target) target.scrollIntoView({behavior:'smooth'});
+    };
+    dot.addEventListener('click', triggerAction);
+    dot.addEventListener('keydown', e=>{
+      if(e.key === 'Enter' || e.key === ' '){
+        e.preventDefault();
+        triggerAction();
+      }
     });
   });
 
@@ -2191,13 +2203,13 @@ function sharePortfolio(){
 
 <!-- FLOATING NAV DOTS -->
 <div id="nav-dots">
-  <div class="nav-dot active" data-target="hero"><span class="nav-dot-label">Home</span></div>
-  <div class="nav-dot" data-target="about"><span class="nav-dot-label">About</span></div>
-  <div class="nav-dot" data-target="skills"><span class="nav-dot-label">Skills</span></div>
-  <div class="nav-dot" data-target="projects"><span class="nav-dot-label">Projects</span></div>
-  <div class="nav-dot" data-target="stats"><span class="nav-dot-label">Stats</span></div>
-  <div class="nav-dot" data-target="testimonials"><span class="nav-dot-label">Reviews</span></div>
-  <div class="nav-dot" data-target="contact"><span class="nav-dot-label">Contact</span></div>
+  <div class="nav-dot active" data-target="hero" role="button" tabindex="0" aria-label="Scroll to Home"><span class="nav-dot-label">Home</span></div>
+  <div class="nav-dot" data-target="about" role="button" tabindex="0" aria-label="Scroll to About"><span class="nav-dot-label">About</span></div>
+  <div class="nav-dot" data-target="skills" role="button" tabindex="0" aria-label="Scroll to Skills"><span class="nav-dot-label">Skills</span></div>
+  <div class="nav-dot" data-target="projects" role="button" tabindex="0" aria-label="Scroll to Projects"><span class="nav-dot-label">Projects</span></div>
+  <div class="nav-dot" data-target="stats" role="button" tabindex="0" aria-label="Scroll to Stats"><span class="nav-dot-label">Stats</span></div>
+  <div class="nav-dot" data-target="testimonials" role="button" tabindex="0" aria-label="Scroll to Reviews"><span class="nav-dot-label">Reviews</span></div>
+  <div class="nav-dot" data-target="contact" role="button" tabindex="0" aria-label="Scroll to Contact"><span class="nav-dot-label">Contact</span></div>
 </div>
 
 
@@ -2228,7 +2240,7 @@ function sharePortfolio(){
 </nav>
 
 <!-- SHARE BUTTON (Mobile) -->
-<button id="share-btn" onclick="sharePortfolio()" title="Share Portfolio">
+<button id="share-btn" onclick="sharePortfolio()" title="Share Portfolio" aria-label="Share Portfolio">
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
     <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
     <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
